@@ -134,7 +134,7 @@ tr.hl td, tr.hl th { background: var(--cream); }
 
 /* photo band */
 .band { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; background: var(--line); }
-.band figure { margin: 0; background: var(--tile); display: grid; grid-template-rows: auto 1fr; }
+.band figure { margin: 0; min-width: 0; background: var(--tile); display: grid; grid-template-rows: auto 1fr; }
 .band img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .band figcaption { padding: 8px 16px 12px; font-size: 11px; color: var(--muted); background: var(--paper); }
 .band figcaption b { display: block; color: var(--ink); font-size: 12px; margin-bottom: 2px; }
